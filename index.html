@@ -4,265 +4,205 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Zulfakkar Portfolio</title>
-<meta name="claude:search" content="A one-page personal portfolio for a self-taught Web3 and AI-assisted builder. A dark deep-sea page opens with a 3D chain of glowing blocks, one per milestone, followed by project cards (tokens on BNB Chain, a trading journal app, a Python trading bot, a personal AI agent), a four-step how-I-work strip, skill meters, roles wanted and contact links. It works like a CV or resume website.">
+<meta name="claude:search" content="A personal portfolio laid out like a modern CV: a dark navy side panel with a portrait photo, name, summary and contact links, and a right column with a short profile table, skill tiles with icons, illustrated project cards, learning, languages and a commitment note. Electric blue accents and diagonal stripes. Also known as a resume website or online CV.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE confident personal site for a Web3 builder, calm and exact
-   IDEA a block explorer at night: each milestone is a confirmed block on one chain
-   PICTURE a 3D chain of cubes across the full width, a light pulse travelling block to block
-   COLOUR deep sea #0a2540 ground, sky #8fd3ff, white, signal pink #ff5c8a (fixed dark world)
-   TYPE Hanken Grotesk 300 very large + Hanken Grotesk
-   LAYOUT title across the top, chain full width beneath, figures in a strip; phone: chain turns vertical */
-:root{color-scheme:dark;--bg:#0a2540;--deep:#071a2e;--panel:#0f2f52;--ink:#f4f8fc;--mute:#a9bdd3;--line:#24496f;--sky:#8fd3ff;--pink:#ff5c8a}
+/* VOICE confident job-application CV, clean and modern
+   IDEA a printed CV sheet: photo side panel + information column, like the reference the owner chose
+   PICTURE the portrait filling the top of the side panel, name set large over it
+   COLOUR navy #0b1626 ground, panel #111f33, electric blue #2f8cff, sky #7cc4ff (fixed dark world)
+   TYPE Plus Jakarta Sans 800 display + Plus Jakarta Sans text
+   LAYOUT two columns (side panel 38%, info 62%) on laptop; phone: panel first, then sections */
+:root{color-scheme:dark;--bg:#0b1626;--deep:#08111e;--panel:#111f33;--card:#14253d;--line:#223a5a;--ink:#f2f6fb;--mute:#9fb2c9;--blue:#2f8cff;--sky:#7cc4ff}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
-.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-h1,h2,h3{line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
-h2{font-size:clamp(30px,3.6vw,44px);font-weight:300;margin-bottom:28px}
-h2 b{font-weight:800}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--deep);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.02em}
 a{color:var(--sky)}
+.sheet{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,38fr) minmax(0,62fr);background:var(--bg);min-height:100svh;position:relative;overflow:hidden}
+@media(max-width:900px){.sheet{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<div class="sheet">
 
 <style>
-nav{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding:14px max(5vw,16px);background:color-mix(in srgb,var(--deep) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:var(--ink);text-decoration:none}
-.logo svg{width:26px;height:26px}
-nav .links{display:flex;flex-wrap:wrap;gap:4px 20px}
-nav .links a{color:var(--mute);text-decoration:none;font-weight:500;padding:6px 0}
-nav .links a:hover,nav .links a:focus-visible{color:var(--ink)}
-.hero{background:radial-gradient(120% 80% at 80% 0%,#123d68 0%,var(--bg) 55%),var(--bg);padding-bottom:0}
-.hero .name{font-size:clamp(48px,9vw,120px);font-weight:800;letter-spacing:-.04em;line-height:.95;background:linear-gradient(100deg,#fff 30%,#8fd3ff 70%,#ff5c8a);-webkit-background-clip:text;background-clip:text;color:transparent}
-.role1{font-size:clamp(22px,2.6vw,32px);font-weight:300;margin:10px 0 0;letter-spacing:-.01em}
-.role1 b{font-weight:800}
-.fig{border:1px solid var(--line);border-radius:22px;background:radial-gradient(70% 90% at 50% 40%,rgba(143,211,255,.10),transparent 70%),linear-gradient(180deg,rgba(7,26,46,.5),rgba(7,26,46,.9))}
-.hero .top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:end}
-.lead{font-size:18px;color:var(--mute);max-width:52ch;margin:0}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;font-weight:700;text-decoration:none;border-radius:999px}
-.btn.p{background:var(--pink);color:#fff}
-.btn.s{border:1.5px solid var(--sky);color:var(--sky)}
-.btn:hover{filter:brightness(1.1)}
-.avail{display:inline-flex;align-items:center;gap:8px;font-weight:500;color:var(--sky);margin-bottom:18px}
-.avail i{width:9px;height:9px;border-radius:50%;background:#5df2a8;box-shadow:0 0 0 4px rgba(93,242,168,.18)}
-@media(max-width:820px){.hero .top{grid-template-columns:1fr}}
-.fig{position:relative;min-height:330px;margin-top:30px}
-.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.fig text{font-family:"Hanken Grotesk",system-ui,sans-serif;paint-order:stroke;stroke:var(--bg);stroke-width:4px}
-@media(max-width:600px){.fig{min-height:560px}}
-.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);margin-top:10px}
-.strip div{padding:22px 18px 26px 0}
-.strip div+div{padding-left:18px;border-left:1px solid var(--line)}
-.strip strong{display:block;font-size:clamp(30px,3.4vw,44px);font-weight:300;line-height:1;white-space:nowrap}
-.strip span{font-size:14px;color:var(--mute)}
-@media(max-width:700px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}.strip div:nth-child(3){padding-left:0;border-left:0}.strip div:nth-child(n+3){border-top:1px solid var(--line)}}
+.side{position:relative;background:linear-gradient(180deg,#0d1b2e,#0a1524);border-right:1px solid var(--line);display:flex;flex-direction:column}
+.brand{position:absolute;top:22px;left:24px;z-index:2;display:flex;align-items:center;gap:10px}
+.brand svg{width:40px;height:40px}
+.brand b{display:block;font-size:20px;font-weight:800;line-height:1}
+.brand span{font-size:13px;color:var(--mute);letter-spacing:.04em}
+.photo{position:relative;aspect-ratio:720/868;max-height:620px;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,21,36,.55) 0%,rgba(10,21,36,0) 22%,rgba(10,21,36,0) 58%,#0b1829 100%)}
+.who{position:relative;z-index:1;margin-top:-120px;padding:0 28px}
+.who h1{font-size:clamp(40px,5vw,60px);font-weight:800}
+.who .tag{font-size:18px;color:var(--sky);font-weight:600;margin-top:8px}
+.sum{padding:18px 28px 0;color:#d4dfec;margin:0}
+.contact{list-style:none;margin:22px 28px 0;padding:18px 0 0;border-top:1px solid var(--line);display:grid;gap:12px}
+.contact a,.contact span{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:center;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.contact a:hover{color:var(--sky)}
+.ic{width:36px;height:36px;border-radius:10px;background:var(--blue);display:grid;place-items:center}
+.ic svg{width:20px;height:20px}
+.stripes{margin-top:auto;height:90px;position:relative;overflow:hidden}
+.stripes i{position:absolute;bottom:-20px;width:34px;height:180px;background:var(--blue);transform:skewX(-28deg);opacity:.9}
+.stripes i:nth-child(1){right:60px}.stripes i:nth-child(2){right:4px;opacity:.5}
 </style>
-<nav><a class="logo" href="#top"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 2 23 7.5v11L13 24 3 18.5v-11z" fill="#8fd3ff"/><path d="M13 13 23 7.5v11L13 24z" fill="#4a9fd6"/><path d="M13 13 3 7.5v11L13 24z" fill="#2c75ad"/><path d="M13 2 23 7.5 13 13 3 7.5z" fill="#ff5c8a"/></svg>Zulfakkar</a><div class="links"><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+<aside class="side">
+<div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 7h25v6L17 28h16v5H7v-6L23 12H8z" fill="#2f8cff"/><path d="M8 7h25v2H8z" fill="#7cc4ff"/></svg><div><b>Zef.Ja</b><span>Portfolio</span></div></div>
+<div class="photo"><img src="photo.jpg" alt="Portrait of Zulfakkar"></div>
+<div class="who">
+<h1>Zulfakkar</h1>
+<div class="tag">Web3 Builder · AI-assisted Developer · Trader</div>
+</div>
+<p class="sum">Disciplined, fast learner and results-focused. I build real products with AI tools, from tokens on BNB Chain to a trading-journal app, and I'm ready to contribute to a remote team while growing my skills further.</p>
+<ul class="contact">
+<li><a href="mailto:zulfakkar.dev@gmail.com"><span class="ic"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14v10H3zM3 5l7 6 7-6" stroke="#fff" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg></span>zulfakkar.dev@gmail.com</a></li>
+<li><a href="https://t.me/zulfakkar_dev"><span class="ic"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.5 9.5 17 4l-2.6 12-4.4-3.4-2 2.4v-4l6-5.4-7.4 4.6z" fill="#fff"/></svg></span>Telegram @zulfakkar_dev</a></li>
+<li><a href="https://x.com/zulfakkar_dev"><span class="ic"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4h4l8 12h-4zM16 4 4 16" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></span>X @zulfakkar_dev</a></li>
+<li><a href="https://github.com/landewa"><span class="ic"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 17v-2c-3 .7-3.6-1.4-3.6-1.4M7 17h6v-2.6c0-.9-.3-1.5-.9-1.9 2-.2 3.4-1 3.4-3.6 0-.9-.3-1.6-.9-2.2.1-.5.1-1.3-.1-2 0 0-.8-.2-2.4.9a8 8 0 0 0-4.4 0C6.1 3.5 5.3 3.7 5.3 3.7c-.3.7-.3 1.5-.1 2-.6.6-.9 1.3-.9 2.2 0 2.6 1.4 3.4 3.4 3.6-.6.4-.9 1-.9 2" stroke="#fff" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>github.com/landewa</a></li>
+<li><span><span class="ic"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 18s6-5.2 6-10a6 6 0 0 0-12 0c0 4.8 6 10 6 10z" fill="#fff"/><circle cx="10" cy="8" r="2.2" fill="#2f8cff"/></svg></span>North Maluku, Indonesia (UTC+9)</span></li>
+</ul>
+<div class="stripes" aria-hidden="true"><i></i><i></i></div>
+</aside>
 
-<header class="band hero" id="top"><div class="wrap">
+<style>
+.main{padding:28px clamp(18px,3.4vw,44px) 40px;display:grid;gap:22px;align-content:start}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:14px;padding-bottom:6px}
+.top h2{font-size:clamp(34px,4.6vw,52px);font-weight:800}
+.top .sub{font-size:20px;color:#d4dfec;margin-top:4px}
+.top .bar{width:64px;height:6px;border-radius:9px;background:var(--blue);margin-top:14px}
+.top .ready{text-align:right;color:#d4dfec;border-right:4px solid var(--blue);padding-right:12px;font-size:15px}
+.top .ready b{display:block;color:var(--ink)}
+.sec{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.hd{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.hd .ic{width:38px;height:38px}
+.hd h3{font-size:24px;font-weight:800}
+.prof{display:grid;grid-template-columns:8.5em minmax(0,1fr);margin:0}
+.prof dt,.prof dd{padding:7px 0;border-bottom:1px solid var(--line);margin:0}
+.prof dt{font-weight:700}
+.prof dd{color:#d4dfec}
+.prof dt:last-of-type,.prof dd:last-of-type{border-bottom:0}
+</style>
+<main class="main">
 <div class="top">
-<div>
-<div class="avail"><i></i>Available for remote work</div>
-<h1 class="name">Zulfakkar</h1>
-<p class="role1">Web3 and <b>AI-assisted</b> builder</p>
+<div><h2>Portfolio</h2><div class="sub">Open to remote work</div><div class="bar"></div></div>
+<div class="ready"><b>Ready to join</b>and grow with your team</div>
 </div>
-<div>
-<p class="lead">Self-taught from a remote corner of Indonesia. I ship real things with AI as my co-pilot: tokens live on BNB Chain, a trading-journal app for Android and web, and Python automation for MetaTrader 5.</p>
-<div class="cta"><a class="btn p" href="#contact">Hire me</a><a class="btn s" href="#work">See projects</a></div>
-</div>
-</div>
-<div class="fig" id="chainbox"><svg id="cs" role="img" aria-label="Milestones drawn as a chain of blocks, oldest on the left"></svg></div>
-<div class="strip">
-<div><strong>2</strong><span>tokens on BNB Chain mainnet</span></div>
-<div><strong>5</strong><span>projects built with AI</span></div>
-<div><strong>2022</strong><span>started in crypto</span></div>
-<div><strong>UTC+7–9</strong><span>evenings and nights</span></div>
-</div>
-</div></header>
+
+<section class="sec" id="profile">
+<div class="hd"><span class="ic"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="7" r="3.4" fill="#fff"/><path d="M3.5 17c.8-3.4 3.4-5 6.5-5s5.7 1.6 6.5 5z" fill="#fff"/></svg></span><h3>Short profile</h3></div>
+<dl class="prof">
+<dt>Name</dt><dd>Zulfakkar</dd>
+<dt>Age</dt><dd>19</dd>
+<dt>Based in</dt><dd>North Maluku, Indonesia</dd>
+<dt>Status</dt><dd>Self-taught builder, available for remote work (evenings and nights, UTC+9)</dd>
+<dt>Interests</dt><dd>Web3 and tokens, AI-assisted software, trading systems and digital products</dd>
+</dl>
+</section>
 
 <style>
-#work{background:var(--deep)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:18px}
-.card{position:relative;background:linear-gradient(160deg,#123a63,var(--panel) 60%);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
-.card:hover{border-color:var(--sky)}
-.card .hd{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.card .blk{font-size:14px;color:var(--mute);display:flex;align-items:center;gap:8px}
-.card .blk svg{width:26px;height:26px}
-.card.live{border-color:rgba(255,92,138,.45);box-shadow:0 0 0 1px rgba(255,92,138,.12),0 18px 40px -24px rgba(255,92,138,.6)}
-.st{white-space:nowrap;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;border:1px solid var(--sky);color:var(--sky)}
-.st.live{background:var(--pink);border-color:var(--pink);color:#fff}
-.card h3{font-size:26px;font-weight:700}
-.card p{margin:0;color:var(--mute)}
-.card ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
-.card li{padding-left:18px;position:relative}
-.card li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;background:var(--sky);transform:rotate(45deg)}
-.card .go{font-weight:700;text-decoration:none}
-.card .go:hover{text-decoration:underline}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
-.tags span{font-size:13px;padding:3px 10px;border-radius:999px;background:rgba(143,211,255,.1);color:var(--sky)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px}
+.sk{display:grid;grid-template-columns:40px minmax(0,1fr);gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.sk svg{width:40px;height:40px}
+.sk b{display:block;font-size:15px}
+.sk span{font-size:13px;color:var(--mute)}
 </style>
-<section class="band" id="work"><div class="wrap">
-<h2>Selected <b>projects</b></h2>
-<div class="grid" id="cards"></div>
-</div></section>
+<section class="sec" id="skills">
+<div class="hd"><span class="ic"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16V10M8 16V6M12 16V8M16 16V4" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></span><h3>Skills</h3></div>
+<div class="skills" id="sk"></div>
+</section>
 
 <style>
-#how{background:var(--bg);border-top:1px solid var(--line)}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--panel)}
-.step{padding:24px 22px;display:grid;gap:10px;align-content:start}
-.step+.step{border-left:1px solid var(--line)}
-.step svg{width:56px;height:56px}
-.step b{font-size:20px;font-weight:700}
-.step span{color:var(--mute);font-size:15px}
-@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.step:nth-child(3){border-left:0}.step:nth-child(n+3){border-top:1px solid var(--line)}}
-@media(max-width:480px){.steps{grid-template-columns:1fr}.step+.step{border-left:0;border-top:1px solid var(--line)}}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.pc:hover{border-color:var(--blue)}
+.pc .art{aspect-ratio:16/9;display:block;width:100%;background:#0a1628}
+.pc .tx{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.pc b{font-size:16px}
+.pc span{font-size:13px;color:var(--mute)}
+.pc .st{align-self:flex-start;font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px;margin-top:6px;white-space:nowrap}
+.st.live{background:var(--blue);color:#fff}.st.dev{border:1px solid var(--sky);color:var(--sky)}
+.pc a{font-size:13px;font-weight:700;margin-top:4px}
 </style>
-<section class="band" id="how"><div class="wrap">
-<h2>How I <b>work</b></h2>
-<div class="steps" id="steps"></div>
-</div></section>
+<section class="sec" id="work">
+<div class="hd"><span class="ic"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="6" width="14" height="10" rx="2" fill="#fff"/><path d="M7.5 6V4.5h5V6" stroke="#fff" stroke-width="1.8" fill="none"/></svg></span><h3>Projects</h3></div>
+<div class="proj" id="pj"></div>
+</section>
 
 <style>
-.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:36px;align-items:start}
-@media(max-width:860px){.two{grid-template-columns:1fr}}
-.sk{display:grid;gap:18px}
-.sk .r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:baseline}
-.sk .r b{font-size:18px;font-weight:700}
-.sk .r em{font-style:normal;font-size:14px;color:var(--sky);white-space:nowrap}
-.sk .r p{grid-column:1/-1;margin:0;color:var(--mute);font-size:15px}
-.bar{grid-column:1/-1;height:8px;border-radius:99px;background:var(--line);overflow:hidden}
-.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--sky),var(--pink))}
-.roles{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}
-.roles h3{font-size:24px;font-weight:700;margin-bottom:16px}
-.role{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line)}
-.role svg{width:40px;height:40px}
-.role b{display:block}
-.role span{color:var(--mute);font-size:15px}
-.pay{margin:14px 0 0;font-size:14px;color:var(--mute)}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+@media(max-width:640px){.duo{grid-template-columns:1fr}}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.list li{position:relative;padding-left:20px;color:#d4dfec}
+.list li::before{content:"";position:absolute;left:2px;top:.55em;width:8px;height:8px;border-radius:50%;border:2px solid var(--sky)}
+.lang{display:grid;gap:12px}
+.lang div{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:center}
+.lang svg{width:34px;height:22px;border-radius:4px}
+.lang b{font-weight:700}
+.lang span{color:var(--mute)}
+.commit{border:1.5px solid var(--blue);background:linear-gradient(135deg,rgba(47,140,255,.14),rgba(47,140,255,.03));border-radius:18px;padding:20px 22px;display:grid;grid-template-columns:46px minmax(0,1fr);gap:14px;align-items:start}
+.commit svg{width:46px;height:46px}
+.commit h3{font-size:22px;color:var(--sky);font-weight:800;margin-bottom:6px}
+.commit p{margin:0;color:#d4dfec}
+footer{grid-column:1/-1;padding:16px 24px;border-top:1px solid var(--line);font-size:14px;color:var(--mute);background:var(--deep)}
 </style>
-<section class="band" id="skills"><div class="wrap two">
-<div>
-<h2>What I <b>do well</b></h2>
-<div class="sk" id="sk"></div>
+<div class="duo">
+<section class="sec" id="learning">
+<div class="hd"><span class="ic"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="8" r="4.6" fill="#fff"/><path d="M7 12l-1.5 6L10 16l4.5 2L13 12" fill="#fff"/></svg></span><h3>Learning</h3></div>
+<ul class="list">
+<li>Blockchain and token development on BNB Chain (self-study)</li>
+<li>Web apps with AI tools: GitHub, Vercel, Next.js (self-study)</li>
+<li>Python automation and MetaTrader 5 (self-study)</li>
+<li>Trading and risk management (self-study, since 2025)</li>
+</ul>
+</section>
+<section class="sec" id="languages">
+<div class="hd"><span class="ic"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" stroke="#fff" stroke-width="1.8" fill="none"/><path d="M3 10h14M10 3c2.4 2.2 2.4 11.8 0 14M10 3c-2.4 2.2-2.4 11.8 0 14" stroke="#fff" stroke-width="1.5" fill="none"/></svg></span><h3>Languages</h3></div>
+<div class="lang">
+<div><svg viewBox="0 0 34 22" aria-hidden="true"><rect width="34" height="11" fill="#e70011"/><rect y="11" width="34" height="11" fill="#fff"/></svg><p style="margin:0"><b>Indonesian</b> <span>Native</span></p></div>
+<div><svg viewBox="0 0 34 22" aria-hidden="true"><rect width="34" height="22" fill="#012169"/><path d="M0 0l34 22M34 0 0 22" stroke="#fff" stroke-width="4.4"/><path d="M0 0l34 22M34 0 0 22" stroke="#c8102e" stroke-width="1.6"/><path d="M17 0v22M0 11h34" stroke="#fff" stroke-width="7"/><path d="M17 0v22M0 11h34" stroke="#c8102e" stroke-width="4"/></svg><p style="margin:0"><b>English</b> <span>Basic to intermediate, written with translation tools</span></p></div>
 </div>
-<div class="roles">
-<h3>Roles I'm looking for</h3>
-<div class="role"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#ff5c8a"/><path d="M11 14h18v10H18l-5 4v-4h-2z" fill="#fff"/></svg><div><b>Web3 community moderator</b><span>Telegram or Discord: answering members, removing spam and scams, posting updates.</span></div></div>
-<div class="role"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#8fd3ff"/><path d="M12 21l5 5 11-12" stroke="#0a2540" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>AI trainer / data annotator</b><span>Reviewing and rating AI answers, including simple code.</span></div></div>
-<div class="role"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#f4f8fc"/><path d="M16 14l-6 6 6 6M24 14l6 6-6 6" stroke="#0a2540" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Junior AI-assisted developer</b><span>Landing pages, Telegram bots, token setups, small Python tools.</span></div></div>
-<p class="pay">Paid by bank transfer, PayPal or USDT.</p>
+</section>
 </div>
-</div></section>
 
-<style>
-#about{background:var(--sky);color:var(--bg)}
-#about h2{color:var(--bg)}
-#about p{margin:0 0 14px;font-size:18px;max-width:60ch}
-.tl{display:grid;gap:0}
-.tl div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:14px;padding:12px 0;border-top:1.5px solid rgba(10,37,64,.25)}
-.tl b{font-size:22px;font-weight:800;white-space:nowrap}
-.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.tools span{border:1.5px solid var(--bg);border-radius:999px;padding:4px 12px;font-weight:500}
-</style>
-<section class="band" id="about"><div class="wrap two">
-<div>
-<h2>About <b>me</b></h2>
-<p>I grew up in a remote area and only got regular internet in 2020. I taught myself everything since, mostly at night after a full day of physical work.</p>
-<p>I use AI tools every day to plan, code, debug and learn. I don't let AI think for me: I test every step, work in milestones and keep backups and version control.</p>
-<p>Native Indonesian. I work in English with the help of translation tools.</p>
-<div class="tools"><span>Claude</span><span>ChatGPT</span><span>Gemini</span><span>Python</span><span>MetaTrader 5</span><span>BNB Chain</span><span>MetaMask</span><span>GitHub</span><span>Vercel</span><span>Next.js</span><span>Ollama</span></div>
+<div class="commit">
+<svg viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="19" stroke="#7cc4ff" stroke-width="3" fill="none"/><circle cx="23" cy="23" r="11" stroke="#7cc4ff" stroke-width="3" fill="none"/><circle cx="23" cy="23" r="3.5" fill="#7cc4ff"/><path d="M23 23 39 7M33 7h6v6" stroke="#2f8cff" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+<div><h3>My commitment</h3><p>I work with full responsibility and discipline, adapt quickly, and keep learning so I can deliver the best results for your team.</p></div>
 </div>
-<div class="tl">
-<div><b>2020</b><span>First regular internet access</span></div>
-<div><b>2022</b><span>Started learning crypto and blockchain</span></div>
-<div><b>2025</b><span>Trading forex and gold on MetaTrader 5</span></div>
-<div><b>2026</b><span>Launched two tokens, a trading-journal app and started building trading and AI automation</span></div>
+</main>
+<footer>Zulfakkar · Zef.Ja · North Maluku, Indonesia · 2026</footer>
 </div>
-</div></section>
-
-<style>
-#contact{background:var(--deep)}
-.cl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
-.cl a{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--ink);text-decoration:none}
-.cl a:hover,.cl a:focus-visible{border-color:var(--pink)}
-.cl svg{width:44px;height:44px}
-.cl span{display:block;font-size:14px;color:var(--mute)}
-.cl b{overflow-wrap:anywhere;font-weight:700}
-.note{color:var(--mute);margin-top:16px}
-footer{padding:22px max(5vw,16px);border-top:1px solid var(--line);font-size:14px;color:var(--mute);background:var(--deep)}
-</style>
-<section class="band" id="contact"><div class="wrap">
-<h2>Let's <b>work together</b></h2>
-<div class="cl">
-<a href="mailto:zulfakkar.dev@gmail.com"><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#ff5c8a"/><path d="M12 15h20v14H12z M12 15l10 8 10-8" stroke="#fff" stroke-width="2.4" fill="none" stroke-linejoin="round"/></svg><div><span>Email</span><b>zulfakkar.dev@gmail.com</b></div></a>
-<a href="https://t.me/zulfakkar_dev"><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#8fd3ff"/><path d="M11 21.5 32 13l-4 19-7-5-3 4v-6l9-8-11 6z" fill="#0a2540"/></svg><div><span>Telegram</span><b>@zulfakkar_dev</b></div></a>
-<a href="https://x.com/zulfakkar_dev"><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#f4f8fc"/><path d="M14 13h5l11 18h-5zM29 13 15 31" stroke="#0a2540" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg><div><span>X (Twitter)</span><b>@zulfakkar_dev</b></div></a>
-<a href="https://github.com/landewa"><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#123d68" stroke="#24496f"/><path d="M17 31v-3c-4 1-5-2-5-2m5 5h10v-4c0-1.5-.5-2.5-1.5-3 3-.3 5-1.7 5-5.5 0-1.3-.5-2.4-1.3-3.3.2-.8.2-2-.2-3 0 0-1.2-.3-3.6 1.3a12 12 0 0 0-6.8 0c-2.4-1.6-3.6-1.3-3.6-1.3-.4 1-.4 2.2-.2 3-.8.9-1.3 2-1.3 3.3 0 3.8 2 5.2 5 5.5-1 .5-1.5 1.5-1.5 3" stroke="#8fd3ff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><span>GitHub</span><b>github.com/landewa</b></div></a>
-</div>
-<p class="note">Fastest reply: Telegram or email. Email address: zulfakkar.dev@gmail.com</p>
-</div></section>
-<footer>Zulfakkar · Indonesia · Portfolio 2026</footer>
 
 <script>
 {
-const P=[
-{n:"Block 01",t:"LUMBUNG (LBG) token",s:"live",d:"BEP-20 token on BNB Smart Chain mainnet with a separate staking contract.",l:["Total supply: 10,000,000,000 LBG","Built-in transaction tax, activated with the utility launch","Staking contract live; liquidity pool planned"],g:["Solidity","BNB Chain","Staking"]},
-{n:"Block 02",t:"SAR (SAADA RESERVE) token",s:"live",d:"Token on BNB Chain with its own website and a real-world utility plan.",l:["Website built with Next.js on Vercel","Utility in design: an intercity transport marketplace","Tokenomics and whitepaper drafted"],g:["BNB Chain","Next.js","Tokenomics"],u:"https://saadareserve.com"},
-{n:"Block 03",t:"SAADA Journal",s:"live",d:"Trading journal for beginner traders, as an Android app and a web app, with AI insights.",l:["Android APK installed and tested on device","Web app deployed on Vercel","AI insights powered by Google Gemini"],g:["Android","Web app","Gemini API"],u:"https://saada-jurnal.vercel.app"},
-{n:"Block 04",t:"SAADA Auto Trader",s:"testing",d:"Python bot connected to MetaTrader 5 for gold (XAUUSD), built step by step with numbered tests.",l:["Read-only connection audit before any order logic","Two settings profiles simulated side by side","No profit claims: still in testing"],g:["Python","MetaTrader 5","Automation"]},
-{n:"Block 05",t:"JARVIS personal AI agent",s:"testing",d:"A personal AI assistant for Windows, planned as a long-term, milestone-based project.",l:["Python environment, config, SQLite and passing tests","Local language model through Ollama","Architecture blueprint before new features"],g:["Python","Ollama","SQLite"]}
-];
-const S=[
-["Web3","Deploy BEP-20 tokens and staking contracts, use MetaMask, explain tokenomics",60],
-["Crypto community","Explain wallets, tokens and common scams to beginners",65],
-["AI-assisted coding","Plan, prompt, test and debug with Claude, ChatGPT and Gemini",80],
-["Web apps","Build and deploy sites on Vercel from GitHub",60],
-["Python","Scripts, automation, MetaTrader 5 connection",45],
-["Trading","Forex and gold markets on MT5 since 2025",45]
-];
-const lvl=v=>v>=75?"Strong":v>=55?"Working":"Growing";
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-document.getElementById("cards").innerHTML=P.map(p=>`<article class="card ${p.s}"><div class="hd"><span class="blk"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 3 22 8v10l-9 5-9-5V8z" fill="${p.s==="live"?"#c93a63":"none"}" stroke="${p.s==="live"?"#ff5c8a":"#8fd3ff"}" stroke-width="1.6"/><path d="M13 3 22 8 13 13 4 8z" fill="${p.s==="live"?"#ff8aab":"none"}" stroke="${p.s==="live"?"#ff5c8a":"#8fd3ff"}" stroke-width="1.6"/></svg>${esc(p.n)}</span><span class="st ${p.s}">${p.s==="live"?"Live":"In testing"}</span></div><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><ul>${p.l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${p.u?`<a class="go" href="${esc(p.u)}">Visit ${esc(p.u.replace("https://",""))} →</a>`:""}<div class="tags">${p.g.map(x=>`<span>${esc(x)}</span>`).join("")}</div></article>`).join("");
-document.getElementById("sk").innerHTML=S.map(r=>`<div class="r"><b>${esc(r[0])}</b><em>${lvl(r[2])}</em><div class="bar"><i style="width:${r[2]}%"></i></div><p>${esc(r[1])}</p></div>`).join("");
-const W4=[["Plan","Split the goal into small milestones and write down what done looks like.",1],["Build with AI","Use Claude, ChatGPT or Gemini to draft code, then read and adjust it.",2],["Test","Run every step, check the result and fix errors before moving on.",3],["Ship","Deploy, back up, and keep notes so the next change is safe.",4]];
-document.getElementById("steps").innerHTML=W4.map(w=>{let st="";for(let j=0;j<4;j++){const on=j<w[2],y=40-j*9;st+=`<path d="M28 ${y-8} 46 ${y}v6L28 ${y+14} 10 ${y+6}v-6z" fill="${on?(j===3?"#ff5c8a":"#4a9fd6"):"none"}" stroke="${on?(j===3?"#ff8aab":"#8fd3ff"):"#24496f"}" stroke-width="1.5"/>`}return `<div class="step"><svg viewBox="0 0 56 60" aria-hidden="true">${st}</svg><b>${esc(w[0])}</b><span>${esc(w[1])}</span></div>`}).join("");
-const T=[["2020","First internet",1],["2022","Into crypto",1],["2025","Trading MT5",1],["2026","SAR token",2],["2026","LBG + staking",2],["2026","SAADA Journal",2],["2026","Auto Trader",0],["2026","JARVIS",0]];
-const s=document.getElementById("cs");
-const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
-const face=(k)=>k===2?["#ff8aab","#ff5c8a","#c93a63"]:k===1?["#c4e8ff","#8fd3ff","#4a9fd6"]:["none","none","none"];
-const cube=(cx,cy,c,k)=>{const h=c*0.58,f=face(k),dash=k?"":' stroke-dasharray="5 4"',st=k?"none":"#8fd3ff";
-return (k?`<circle cx="${cx}" cy="${cy+c*0.4}" r="${c*2.2}" fill="url(#g${k})"/>`:"")+`<ellipse cx="${cx}" cy="${cy+c*1.15}" rx="${c*0.95}" ry="${c*0.22}" fill="#000" opacity=".28"/>`+
-`<path d="M${cx-c} ${cy}L${cx} ${cy+h}L${cx} ${cy+h+c}L${cx-c} ${cy+c}Z" fill="${f[1]}" stroke="${st}" stroke-width="1.6"${dash}/>`+
-`<path d="M${cx+c} ${cy}L${cx} ${cy+h}L${cx} ${cy+h+c}L${cx+c} ${cy+c}Z" fill="${f[2]}" stroke="${st}" stroke-width="1.6"${dash}/>`+
-`<path d="M${cx} ${cy-h}L${cx+c} ${cy}L${cx} ${cy+h}L${cx-c} ${cy}Z" fill="${f[0]}" stroke="${st}" stroke-width="1.6"${dash}/>`};
-const draw=()=>{
-const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
-const n=T.length,vert=W<600;let out=`<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#8fd3ff" opacity=".18"/></pattern><radialGradient id="g2"><stop offset="0" stop-color="#ff5c8a" stop-opacity=".45"/><stop offset="1" stop-color="#ff5c8a" stop-opacity="0"/></radialGradient><radialGradient id="g1"><stop offset="0" stop-color="#8fd3ff" stop-opacity=".35"/><stop offset="1" stop-color="#8fd3ff" stop-opacity="0"/></radialGradient></defs><rect width="${W}" height="${H}" rx="22" fill="url(#dots)"/>`,pts=[];
-if(!vert){
-const m=Math.max(40,W*0.05),step=(W-2*m)/(n-1),c=Math.min(step*0.3,40),cy=H*0.38;
-for(let i=0;i<n;i++)pts.push([m+i*step,cy+(i%2?18:-6)]);
-out+=`<path id="rail" d="M${pts.map(p=>`${p[0]} ${p[1]+c*0.8}`).join("L")}" stroke="#24496f" stroke-width="3" fill="none"/>`;
-pts.forEach((p,i)=>{const t=T[i];out+=cube(p[0],p[1],c,t[2]);
-out+=`<text x="${p[0]}" y="${p[1]-c*0.75-12}" text-anchor="middle" font-size="14" font-weight="700" fill="#8fd3ff">${t[0]}</text>`;
-out+=`<text x="${p[0]}" y="${p[1]+c*2.1+20}" text-anchor="middle" font-size="${step<110?13:15}" font-weight="500" fill="#f4f8fc">${esc(t[1])}</text>`;});
-}else{
-const m=30,step=(H-2*m)/(n-1),c=Math.min(step*0.26,20),cx=m+c+6;
-for(let i=0;i<n;i++)pts.push([cx,m+i*step]);
-out+=`<path id="rail" d="M${pts.map(p=>`${p[0]} ${p[1]+c*0.8}`).join("L")}" stroke="#24496f" stroke-width="3" fill="none"/>`;
-pts.forEach((p,i)=>{const t=T[i];out+=cube(p[0],p[1],c,t[2]);
-out+=`<text x="${p[0]+c+18}" y="${p[1]+c*0.4}" font-size="14" font-weight="700" fill="#8fd3ff">${t[0]}</text><text x="${p[0]+c+66}" y="${p[1]+c*0.4}" font-size="15" font-weight="500" fill="#f4f8fc">${esc(t[1])}</text>`;});
-}
-out+=`<circle r="7" fill="#fff"><animateMotion dur="7s" repeatCount="indefinite" rotate="auto"><mpath href="#rail"/></animateMotion></circle><circle r="16" fill="#8fd3ff" opacity=".25"><animateMotion dur="7s" repeatCount="indefinite"><mpath href="#rail"/></animateMotion></circle>`;
-out+=`<text x="${vert?W-16:W-8}" y="${H-8}" text-anchor="end" font-size="13" fill="#a9bdd3">Blue: learning · Pink: launched · Dashed: in progress</text>`;
-s.innerHTML=out;
-if(reduce)s.querySelectorAll("animateMotion").forEach(a=>a.parentNode.remove());
+const I={
+web3:'<rect width="40" height="40" rx="10" fill="#f3ba2f"/><path d="M20 9l4 4-4 4-4-4zM12 17l4 4-4 4-4-4zM28 17l4 4-4 4-4-4zM20 25l4 4-4 4-4-4zM20 17l4 4-4 4-4-4z" fill="#0b1626"/>',
+ai:'<rect width="40" height="40" rx="10" fill="#1b3a63"/><rect x="11" y="11" width="18" height="18" rx="4" stroke="#7cc4ff" stroke-width="2" fill="none"/><text x="20" y="24.5" text-anchor="middle" font-size="10" font-weight="800" fill="#7cc4ff" font-family="sans-serif">AI</text><path d="M15 8v3M20 8v3M25 8v3M15 29v3M20 29v3M25 29v3M8 15h3M8 20h3M8 25h3M29 15h3M29 20h3M29 25h3" stroke="#7cc4ff" stroke-width="1.6"/>',
+py:'<rect width="40" height="40" rx="10" fill="#1b3a63"/><path d="M20 8c-5 0-6 2-6 4v3h6v1h-9c-2.5 0-4 2-4 5s1.5 5 4 5h2v-3c0-2 2-4 4-4h7c2 0 3-1 3-3v-4c0-2-2-4-7-4z" fill="#4b8bbe"/><path d="M20 32c5 0 6-2 6-4v-3h-6v-1h9c2.5 0 4-2 4-5s-1.5-5-4-5h-2v3c0 2-2 4-4 4h-7c-2 0-3 1-3 3v4c0 2 2 4 7 4z" fill="#ffd43b"/><circle cx="17" cy="11.5" r="1.3" fill="#fff"/><circle cx="23" cy="28.5" r="1.3" fill="#fff"/>',
+web:'<rect width="40" height="40" rx="10" fill="#1b3a63"/><path d="M16 13l-7 7 7 7M24 13l7 7-7 7" stroke="#f0a35e" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+git:'<rect width="40" height="40" rx="10" fill="#f05032"/><path d="M20 8 32 20 20 32 8 20z" fill="#fff" opacity=".22"/><circle cx="16" cy="14" r="2.4" fill="#fff"/><circle cx="16" cy="26" r="2.4" fill="#fff"/><circle cx="25" cy="20" r="2.4" fill="#fff"/><path d="M16 14v12M16 16c0 3 9 1 9 4" stroke="#fff" stroke-width="2" fill="none"/>',
+trade:'<rect width="40" height="40" rx="10" fill="#0f2c22"/><path d="M8 29l7-7 5 4 11-12" stroke="#34d399" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M26 14h5v5" stroke="#34d399" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M10 32h20" stroke="#34d399" stroke-width="1.4" opacity=".5"/>',
+mod:'<rect width="40" height="40" rx="10" fill="#2f8cff"/><path d="M10 12h20v12H19l-6 5v-5h-3z" fill="#fff"/><path d="M15 18h10" stroke="#2f8cff" stroke-width="2" stroke-linecap="round"/>',
+mt5:'<rect width="40" height="40" rx="10" fill="#1b3a63"/><path d="M11 12v16M11 16h-1M11 24h1M20 10v20M20 13h-1M20 26h1M29 14v12M29 18h1M29 23h-1" stroke="#7cc4ff" stroke-width="1.6"/><rect x="9" y="16" width="4" height="8" fill="#ef4444"/><rect x="18" y="13" width="4" height="13" fill="#34d399"/><rect x="27" y="18" width="4" height="5" fill="#34d399"/>'
 };
-const ro=new ResizeObserver(draw);ro.observe(s);
+const S=[["web3","Web3 & tokens","BEP-20, staking, BNB Chain"],["ai","AI tools","Claude, ChatGPT, Gemini"],["py","Python","Scripts and automation"],["web","Web apps","HTML, CSS, JavaScript, Next.js"],["git","Git & GitHub","Version control, Vercel deploys"],["trade","Trading analysis","Forex and gold, risk management"],["mt5","MetaTrader 5","Charts, bots, testing"],["mod","Community","Crypto support and scam awareness"]];
+document.getElementById("sk").innerHTML=S.map(s=>`<div class="sk"><svg viewBox="0 0 40 40" aria-hidden="true">${I[s[0]]}</svg><div><b>${esc(s[1])}</b><span>${esc(s[2])}</span></div></div>`).join("");
+const A={
+lbg:'<rect width="320" height="180" fill="#0d1d33"/><circle cx="160" cy="92" r="52" fill="#f3ba2f"/><circle cx="160" cy="92" r="40" fill="none" stroke="#0b1626" stroke-width="4"/><text x="160" y="104" text-anchor="middle" font-size="32" font-weight="800" fill="#0b1626" font-family="sans-serif">LBG</text><path d="M30 150h260" stroke="#223a5a"/><circle cx="58" cy="42" r="3" fill="#7cc4ff"/><circle cx="268" cy="136" r="4" fill="#2f8cff"/>',
+sar:'<rect width="320" height="180" fill="#0d1d33"/><circle cx="160" cy="90" r="54" fill="#1b3a63" stroke="#2f8cff" stroke-width="5"/><text x="160" y="103" text-anchor="middle" font-size="34" font-weight="800" fill="#f2f6fb" font-family="sans-serif">SAR</text><path d="M40 160 90 130 130 145 190 105 280 120" stroke="#7cc4ff" stroke-width="3" fill="none"/>',
+sj:'<rect width="320" height="180" fill="#0d1d33"/><rect x="104" y="18" width="112" height="162" rx="16" fill="#08111e" stroke="#2f8cff" stroke-width="3"/><rect x="118" y="40" width="84" height="10" rx="5" fill="#f3ba2f"/><rect x="118" y="60" width="84" height="40" rx="6" fill="#14253d"/><path d="M124 92l14-12 12 6 16-16 18 10" stroke="#34d399" stroke-width="2.5" fill="none"/><rect x="118" y="110" width="40" height="22" rx="5" fill="#14253d"/><rect x="162" y="110" width="40" height="22" rx="5" fill="#14253d"/><rect x="118" y="138" width="84" height="8" rx="4" fill="#223a5a"/>',
+bot:'<rect width="320" height="180" fill="#07101c"/><g stroke="#223a5a"><path d="M0 45h320M0 90h320M0 135h320"/></g><g id="c"></g>',
+jv:'<rect width="320" height="180" fill="#0d1d33"/><circle cx="160" cy="90" r="58" fill="none" stroke="#2f8cff" stroke-width="2" opacity=".5"/><circle cx="160" cy="90" r="40" fill="none" stroke="#7cc4ff" stroke-width="3"/><circle cx="160" cy="90" r="18" fill="#7cc4ff"/><path d="M60 90h40M220 90h40M160 10v22M160 148v22" stroke="#2f8cff" stroke-width="2"/>',
+sn:'<rect width="320" height="180" fill="#0d1d33"/><g stroke="#2f8cff" stroke-width="2"><path d="M80 60 160 90 240 55M160 90 120 140M160 90 215 135M80 60 120 140"/></g><circle cx="160" cy="90" r="18" fill="#2f8cff"/><circle cx="80" cy="60" r="12" fill="#7cc4ff"/><circle cx="240" cy="55" r="12" fill="#7cc4ff"/><circle cx="120" cy="140" r="12" fill="#f3ba2f"/><circle cx="215" cy="135" r="12" fill="#34d399"/>'
+};
+let candles="";{let p=110,s=7;for(let i=0;i<22;i++){s=s*16807%2147483647;const d=(s%41)-18;const o=p,c=Math.max(30,Math.min(150,p-d));const up=c<o;const x=14+i*13.6;candles+=`<path d="M${x+4} ${Math.min(o,c)-8}V${Math.max(o,c)+8}" stroke="${up?'#34d399':'#ef4444'}" stroke-width="1.4"/><rect x="${x}" y="${Math.min(o,c)}" width="8" height="${Math.max(3,Math.abs(o-c))}" fill="${up?'#34d399':'#ef4444'}"/>`;p=c;}}
+A.bot=A.bot.replace('<g id="c"></g>',candles);
+const P=[["lbg","LUMBUNG (LBG) token","BEP-20 token with staking contract on BNB Chain mainnet","live"],["sar","SAR (SAADA RESERVE)","Token on BNB Chain with website and utility plan","live","https://saadareserve.com"],["sj","SAADA Journal","Trading journal: Android app + web, AI insights (Gemini)","live","https://saada-jurnal.vercel.app"],["bot","SAADA Auto Trader","Python + MetaTrader 5 bot for gold, in live simulation","dev"],["jv","JARVIS","Personal AI agent for Windows: Python, Ollama, SQLite","dev"],["sn","S. Network","Interest-based social network, built with AI Studio","dev"]];
+document.getElementById("pj").innerHTML=P.map(p=>`<article class="pc"><svg class="art" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${A[p[0]]}</svg><div class="tx"><b>${esc(p[1])}</b><span>${esc(p[2])}</span>${p[4]?`<a href="${esc(p[4])}">Visit ${esc(p[4].replace("https://",""))} →</a>`:""}<em class="st ${p[3]}" style="font-style:normal">${p[3]==="live"?"Live":"In development"}</em></div></article>`).join("");
 }
 </script>
 </body>
